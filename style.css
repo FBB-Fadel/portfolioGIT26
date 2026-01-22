@@ -1,0 +1,237 @@
+* {
+    margin: 0; /* Supprime les marges par défaut de tous les éléments */
+    padding: 0; /* Supprime les paddings par défaut */
+    box-sizing: border-box; /* Inclut padding et border dans la largeur/hauteur */
+    font-family: "Segoe UI", Arial, sans-serif; /* Police principale */
+}
+
+body {
+    background: #0d0b14; /* Fond  du site */
+    color: #e0d9ff; /* Couleur principale du texte */
+}
+
+/* HEADER */
+header {
+    position: fixed; /* Toujours visible en haut même en scrollant */
+    top: 0;
+    width: 100%;
+    background: #0d0b14; /* Fond du header */
+    border-bottom: 1px solid #7a5cff; /* Ligne violette sous le header */
+    padding: 20px 10%; /* Espace intérieur du header */
+    display: flex; /* Flexbox pour aligner logo et nav */
+    justify-content: space-between; /* Espace entre titre et menu */
+    z-index: 1000; /* Au-dessus du reste du contenu */
+}
+
+nav a {
+    color: #c3b6ff; /* Couleur des liens du menu */
+    margin-left: 18px; /* Espacement entre les liens */
+    text-decoration: none; /* Supprime le soulignement */
+    font-weight: bold; /* Texte en gras */
+}
+
+/* SECTIONS */
+main { 
+    padding-top: 120px; /* Décalage pour ne pas cacher le header */
+}
+
+.section {
+    min-height: 100vh; /* Chaque section prend tout l'écran */
+    padding: 80px 10%; /* Espace intérieur autour du contenu */
+    display: none; /* Caché par défaut, s'affiche quand ciblé */
+}
+
+.section:target { 
+    display: block; /* Affiche la section ciblée par le menu */
+}
+
+/* ACCUEIL */
+.accueil { text-align: center; } /* Centre le texte */
+.accueil h2 { font-size: 4.5rem; } /* Gros titre de bienvenue */
+.prenom { color: #9d8cff; } /* Couleur spéciale pour prénom */
+.accueil-bloc {
+    max-width: 800px;
+    margin: 40px auto; /* Centré horizontalement */
+    padding: 30px;
+    font-size: 1.4rem;
+    background: rgba(122, 92, 255, 0.1); /* Bloc légèrement violet transparent */
+    border-radius: 20px; /* Bords arrondis */
+}
+
+/* PARCOURS */
+.timeline { 
+    text-align: center; 
+    margin-top: 50px; 
+}
+.step {
+    margin: 25px auto;
+    padding: 30px;
+    width: 70%; /* Largeur du bloc */
+    background: rgba(122, 92, 255, 0.15); /* Fond violet léger */
+    border-radius: 20px;
+    font-size: 1.6rem;
+}
+.arrow { font-size: 3rem; } /* Taille des flèches de la timeline */
+
+/* COMPÉTENCES */
+.skills {
+    display: grid; /* Grille pour les compétences */
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* Colonnes adaptatives */
+    gap: 40px; /* Espace entre compétences */
+    margin-top: 40px;
+}
+.skill {
+    background: rgba(122, 92, 255, 0.15); /* Bloc violet léger */
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+.skill img { 
+    width: 90px; 
+    margin-bottom: 15px; /* Espace entre icône et texte */
+}
+
+/* PROJETS */
+.project-card {
+    display: flex; /* Affiche image et texte côte à côte */
+    gap: 40px; /* Espace entre image et texte */
+    background: rgba(122, 92, 255, 0.15); /* Fond violet léger */
+    padding: 30px;
+    border-radius: 20px;
+}
+.project-card img { 
+    width: 300px; 
+    border-radius: 15px; /* Bords arrondis pour image */
+}
+.project-link {
+    display: inline-block; /* Bouton sous le texte */
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #7a5cff; /* Couleur violet */
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+}
+.project-link:hover { 
+    background: #9d8cff; /* Change couleur quand souris dessus */
+}
+
+/* PROCÉDURES */
+.procedures {
+    display: grid; /* Grille pour les procédures */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* Colonnes adaptatives */
+    gap: 30px;
+}
+.procedure {
+    background: rgba(122, 92, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+}
+.procedure a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #9d8cff; /* Couleur du lien */
+    font-weight: bold;
+}
+
+/* DOCUMENTS */
+.documents {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+.document-card {
+    background: rgba(122, 92, 255, 0.15);
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+}
+.document-card img { width: 70px; margin-bottom: 20px; }
+.document-card a {
+    display: inline-block; /* Bouton de téléchargement */
+    margin-top: 15px;
+    padding: 12px 25px;
+    border-radius: 12px;
+    background: #7a5cff;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* BTS SIO BLOCS */
+.bts-blocks {
+    display: flex;
+    flex-direction: column; /* Empile verticalement */
+    gap: 30px;
+    margin-top: 30px;
+}
+.bts-option {
+    background: rgba(122, 92, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    font-size: 1.4rem;
+    line-height: 1.6; /* Hauteur de ligne pour lisibilité */
+}
+.bts-option h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #d3c3ff;
+}
+.bts-choice {
+    margin-top: 30px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ECOLE */
+.ecole-card {
+    display: block; /* Bloc cliquable */
+    max-width: 400px;
+    margin: 30px auto;
+    text-align: center;
+    border: 1px solid #7a5cff; /* Bordure violette */
+    padding: 20px;
+    color: #c3b6ff;
+    text-decoration: none;
+}
+.ecole-card img { width: 100%; border-radius: 15px; }
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin: 12px 0;
+    padding: 12px 25px;
+    border: 1px solid #7a5cff; /* Bordure du bouton */
+    color: #7a5cff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+}
+.btn:hover { 
+    background: #9d8cff; /* Change le fond quand souris dessus */
+    color: #000; /* Texte devient noir */
+}
+
+/* CONTACT */
+.contact {
+    display: grid; /* Grille pour contacts */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Colonnes adaptatives */
+    gap: 30px;
+}
+.contact-item {
+    background: rgba(122, 92, 255, 0.15);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+.contact-item img { width: 45px; margin-bottom: 10px; }
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #7a5cff; /* Ligne au-dessus du footer */
+}
