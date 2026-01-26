@@ -1,3 +1,219 @@
-Mon premier fichier html pour git
-Voici ma 2e ligne
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio BTS SIO – Fadel Bamba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header>
+    <h1>Fadel Bamba – BTS SIO</h1>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#procedures">Procédures</a>
+        <a href="#formation">BTS SIO</a>
+        <a href="#documents">Documents</a>
+        <a href="#ecole">École</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- ACCUEIL -->
+<section id="accueil" class="section accueil">
+    <h2>
+        Bienvenue sur le portfolio de<br>
+        <span class="prenom">Fadel</span>
+    </h2>
+    <div class="accueil-bloc">
+        <p>
+            Étudiant en <strong>BTS Services Informatiques aux Organisations</strong>,  
+            ce portfolio présente mon parcours scolaire, mes compétences techniques,
+            mes projets informatiques ainsi que les procédures réalisées durant ma formation.
+        </p>
+    </div>
+</section>
+
+<!-- PARCOURS -->
+<section id="parcours" class="section">
+    <h2>Parcours scolaire</h2>
+    <div class="timeline">
+        <div class="step">Seconde générale et technologique</div>
+        <div class="arrow">⬇</div>
+        <div class="step">Baccalauréat technologique STI2D</div>
+        <div class="arrow">⬇</div>
+        <div class="step">BTS SIO (en cours)</div>
+    </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="competences" class="section">
+    <h2>Compétences techniques</h2>
+    <div class="skills">
+        <div class="skill"><img src="HTML-5-Badge-Logo.png"><h3>HTML</h3></div>
+        <div class="skill"><img src="css.svg"><h3>CSS</h3></div>
+        <div class="skill"><img src="PHP-logo.svg.png"><h3>PHP</h3></div>
+        <div class="skill"><img src="Python-logo-notext.svg.png"><h3>Python</h3></div>
+        <div class="skill"><img src="Sql_data_base_with_logo.png"><h3>SQL</h3></div>
+        <div class="skill"><img src="linux-tux-1-logo.png"><h3>Linux</h3></div>
+    </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projets" class="section">
+    <h2>Projet informatique</h2>
+    <div class="project-card">
+        <img src="maquette-koo_2_fourchette.png" alt="Projet Koo2fourchette">
+        <div class="project-text">
+            <h3>Koo2fourchette</h3>
+            <p>
+                La société Koo_2_fourchette, spécialisée dans la mise en ligne de recettes,
+                souhaite moderniser son site web et passer à un auto-hébergement.
+                <br><br>
+                Le projet consiste à concevoir une maquette HTML de la page d’accueil
+                et à mettre en place l’infrastructure système et réseau nécessaire.
+            </p>
+            <a href="Projet-AP-SIO1.pdf" download class="project-link">
+                En savoir plus sur le projet
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- PROCÉDURES -->
+<section id="procedures" class="section">
+    <h2>Procédures informatiques </h2>
+    <div class="procedures">
+        <div class="procedure">
+            <h3>Paramétrer la redirection de port en réseau NAT </h3>
+            <a href="Procédure 1.pdf" download>Télécharger</a>
+        </div>
+        <div class="procedure">
+            <h3>Créer un dossier partagé entre l’hôte et l’invité (VirtualBox)</h3>
+            <a href="Procédure 2.pdf" download>Télécharger</a>
+        </div>
+        <div class="procedure">
+            <h3>Configurer une adresse IP statique sur un PC</h3>
+            <a href="Procédure 3.pdf" download>Télécharger</a>
+        </div>
+    </div>
+</section>
+
+<!-- BTS SIO -->
+<section id="formation" class="section">
+    <h2>Formation BTS SIO</h2>
+    <p>
+        Le BTS Services Informatiques aux Organisations (SIO) est une formation de deux ans
+        qui permet d’acquérir des compétences solides dans le domaine de l’informatique
+        et des systèmes d’information. Il se compose de deux options, chacune orientée
+        vers un type de métier précis :
+    </p>
+
+    <div class="bts-blocks">
+        <div class="bts-option">
+            <h4>SISR (Solutions d’Infrastructure, Systèmes et Réseaux)</h4>
+            <p>
+                Cette option est centrée sur la gestion des réseaux et des systèmes informatiques. 
+                Les étudiants y apprennent à installer, sécuriser et maintenir des infrastructures réseau,
+                ainsi qu’à gérer les serveurs et la virtualisation. 
+                Elle prépare principalement aux métiers de technicien ou administrateur réseau.
+            </p>
+        </div>
+        <div class="bts-option">
+            <h4>SLAM (Solutions Logicielles et Applications Métiers)</h4>
+            <p>
+                Cette option se focalise sur le développement de logiciels et d’applications
+                pour répondre aux besoins des entreprises. 
+                Les étudiants apprennent à analyser les besoins, programmer des applications,
+                développer des bases de données et créer des solutions adaptées aux utilisateurs. 
+                Elle prépare aux métiers de développeur d’applications ou programmeur.
+            </p>
+        </div>
+    </div>
+
+    <p class="bts-choice">
+        Pour ma part, j’ai choisi de poursuivre avec l’option <strong>SLAM</strong>, 
+        car je suis particulièrement intéressé par le développement de logiciels et d’applications.
+    </p>
+
+    <a class="btn" target="_blank"
+       href="https://www.onisep.fr/ressources/univers-formation/formations/post-bac/bts-services-informatiques-aux-organisations-option-b-solutions-logicielles-et-applications-metiers">
+        Référentiel officiel BTS SIO
+    </a>
+</section>
+
+<!-- DOCUMENTS -->
+<section id="documents" class="section">
+    <h2>Documents</h2>
+    <div class="documents">
+        <div class="document-card">
+            <img src="lgcv.png" alt="CV">
+            <h3>Mon CV à jour</h3>
+            <p> – BTS SIO</p>
+            <a href="CV_2025-12-31_Fadel_Bamba.pdf" download>Télécharger</a>
+        </div>
+        <div class="document-card">
+            <img src="lgmotiva.png" alt="Lettre de motivation">
+            <h3>Lettre de motivation</h3>
+            <p>Recherche de stage</p>
+            <a href="lettre de motivation.pdf" download>Télécharger</a>
+        </div>
+    </div>
+</section>
+
+<!-- ECOLE -->
+<section id="ecole" class="section">
+    <h2>Établissement scolaire</h2>
+    <a href="#ecole-info" class="ecole-card">
+        <img src="campus.jpg" alt="Campus Saint Aspais">
+        <p>Campus Saint Aspais</p>
+    </a>
+    <a class="btn" target="_blank" href="https://institutionsaintaspais.fr/campus/">
+        Site du Campus Saint Aspais
+    </a>
+</section>
+
+<section id="ecole-info" class="section">
+    <h2>Informations de l’établissement</h2>
+    <p>Campus Saint Aspais</p>
+    <p>Téléphone : 01 60 56 59 59</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <div class="contact">
+        <div class="contact-item">
+             <a href="https://mail.yahoo.com/n/folders/1?.src=ym&reason=myc" target="_blank">
+            <img src="Maillogo.png">
+</a>
+            <p>fadelbamba2006@yahoo.com</p>
+        </div>
+        <div class="contact-item">
+          
+            <a href="https://www.linkedin.com/in/fadel-bamba-8112a9317/" target="_blank">
+    <img src="LinkedInlogo.svg" alt="LinkedIn de Fadel">
+</a>
+
+            <p>Fadel Bamba</p>
+        </div>
+        <div class="contact-item">
+            <img src="Logo-telephone.webp">
+            <p>07 82 46 53 34</p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    © 2025 – Portfolio BTS SIO | Fadel Bamba
+</footer>
+
+</body>
+</html>
